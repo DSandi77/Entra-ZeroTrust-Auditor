@@ -1,0 +1,18 @@
+Entra ID Zero Trust Posture Auditor
+Overview
+In enterprise environments, tracking configuration drift in Conditional Access policies is a major security challenge. This PowerShell script utilizes the Microsoft Graph API to autonomously audit an Entra ID tenant's Conditional Access framework against core Microsoft Zero Trust principles.
+
+Key Capabilities:
+
+Connects securely via Graph API (bypassing legacy AzureAD modules).
+
+Audits for Legacy Authentication blocking.
+
+Verifies MFA enforcement for highly privileged directory roles.
+
+Validates the presence of Identity Protection/Risk-based access controls.
+
+Outputs a structured JSON payload designed to be ingested by broader data governance and compliance reporting tools.
+
+Use Case:
+Developed to run as a scheduled security baseline check to prevent CA policy misconfigurations from exposing the tenant before deploying advanced AI productivity tools (like Copilot) that rely on a secure data perimeter.
